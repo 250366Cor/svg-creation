@@ -77,3 +77,7 @@ Le modèle fourni passe avec 4 calques, 16 groupes d’objets, 0 erreur et 0 ave
 - [SVG : l’élément `g` — MDN](https://developer.mozilla.org/fr/docs/Web/SVG/Element/g)
 - [SVG : attribut `transform` — MDN](https://developer.mozilla.org/fr/docs/Web/SVG/Attribute/transform)
 - [Inkscape](https://inkscape.org/) — logiciel cible pour les calques et l’édition.
+
+## Licence
+
+Distribué sous licence [MIT](LICENSE).
